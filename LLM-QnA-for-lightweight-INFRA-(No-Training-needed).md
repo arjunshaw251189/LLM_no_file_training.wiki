@@ -40,7 +40,7 @@ Start the application and begin asking questions in natural language.
 
 💻 Example Usage
 
-Sample JSON (dummydata/6205.json)
+Sample JSON (dummydata/6205.json) (One example file is added in the project)
 
 {
     "taxonomy": "Bearings/Ball bearings/Deep groove ball bearings",
