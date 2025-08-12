@@ -1,8 +1,26 @@
-Welcome to the LLM_no_file_training wiki!
+Lightweight JSON Q&A Engine (C#)
 
-This is a c# project, Simply developed to answer from the physical file for low cost projects, where minimal GPU will be needed.
-With only using the power of System prompt engineering, it has been done,
-Put your .JSON files in dummydata folder, and start asking questions.
-You have to add the API key and the token to connect to a basic version of any LLM.
+This C# project provides a simple, cost-effective way to query data from local JSON files using minimal computational resources.
+By leveraging system prompt engineering, it avoids the need for high-end GPUs while still enabling natural language interactions.
 
-Happy Hunting
+Features
+
+Low-cost operation – Designed to run without heavy hardware requirements.
+
+Local data processing – Works directly with JSON files stored in the dummydata folder.
+
+Flexible LLM integration – Connect to any basic LLM API for language understanding.
+
+Minimal setup – Just configure your API credentials and start querying.
+
+
+Getting Started
+
+1. Place your .JSON files in the dummydata folder.
+
+
+2. Add your API key and token in the configuration file to connect with your chosen LLM.
+
+
+3. Run the project and start asking questions about your data.
+
