@@ -41,11 +41,15 @@ Start the application and begin asking questions in natural language.
 💻 Example Usage
 
 Sample JSON (dummydata/6205.json) (One example file is added in the project)
-**{**
-    **"taxonomy": "Bearings/Ball bearings/Deep groove ball bearings",**
-    **"designation": "6205",**
-    **"short_description": "Deep groove ball bearing",**
-    **"description": "Single row deep groove ball bearings are particularly versatile, have low friction and are optimized for low noise and low vibration, which enables high rotational speeds. They accommodate radial and axial loads in both directions, are easy to mount, and require less maintenance than many other** bearing types.",
+
+
+***
+
+{
+    "taxonomy": "Bearings/Ball bearings/Deep groove ball bearings",
+    "designation": "6205",
+    "short_description": "Deep groove ball bearing",
+    "description": "Single row deep groove ball bearings are particularly versatile, have low friction and are optimized for low noise and low vibration, which enables high rotational speeds. They accommodate radial and axial loads in both directions, are easy to mount, and require less maintenance than many other bearing types.",
     "category": "Deep groove ball bearings",
     "title": "6205",
     "benefits": "Simple, versatile and robust design\nLow friction\nHigh-speed capability\nAccommodate radial and axial loads in both directions\nRequire little maintenance",
